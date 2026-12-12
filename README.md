@@ -1,0 +1,2 @@
+# VOID Converter
+Upload these files to a new GitHub repository. In Render choose New > Web Service, connect the repository, select Docker runtime, then deploy. Open the generated URL. No API key required. For authorized downloads only. Cloud IP blocks may prevent YouTube downloads. This is a prototype, not a hardened public service; use privately. Jobs are held in memory and files are cleaned on subsequent requests after 15 minutes. Render restarts clear jobs. Local Docker: docker build -t void . then docker run -p 10000:10000 void .
